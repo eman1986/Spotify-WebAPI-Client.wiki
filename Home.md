@@ -1,4 +1,4 @@
-## Official Documentation for the Spotify WebAPI Client.
+## Spotify WebAPI Client Wiki
 
 **This is under heavy development so things will changing often.**
 
