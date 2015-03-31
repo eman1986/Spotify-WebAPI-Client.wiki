@@ -1,6 +1,6 @@
 ## Spotify WebAPI Client Wiki
 
-**This is under heavy development so things will changing often.**
+**This is under heavy development so things will be changing frequently.**
 
 ### System Requirements
 
