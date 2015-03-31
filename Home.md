@@ -1,8 +1,8 @@
-# Official Documentation for the Spotify WebAPI Client.
+## Official Documentation for the Spotify WebAPI Client.
 
 **This is under heavy development so things will changing often.**
 
-## System Requirements
+### System Requirements
 
 In order to use this client you need to have the following:
 
